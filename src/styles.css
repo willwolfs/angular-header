@@ -1,0 +1,25 @@
+.main-header {
+  background-color: #1e88e5; /* Azul */
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.main-header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.main-header nav a:hover {
+  text-decoration: underline;
+}
+/* You can add global styles to this file, and also import other style files */
